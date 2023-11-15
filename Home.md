@@ -1,4 +1,4 @@
-# Welcome to "Your Money My Money" Household Expense Planner Wiki
+# Welcome to 'Your Money My Money' Household Expense Planner Wiki
 
 ## Introduction
 Welcome to the official wiki for "Your Money My Money," the ultimate household expense planner designed to help you and your family manage your finances together seamlessly. Whether you're living with roommates, family members, or partners, this planner will make it easy to collaborate, track expenses, and ensure everyone's financial well-being.
@@ -29,3 +29,9 @@ Welcome to the official wiki for "Your Money My Money," the ultimate household e
 * [Privacy Settings](https://chat.openai.com/c/9bf37e16-20d5-45c0-82fe-fbac986c2af1#privacy-settings)
 ### 8. FAQs
 * [Frequently Asked Questions](https://chat.openai.com/c/9bf37e16-20d5-45c0-82fe-fbac986c2af1#frequently-asked-questions)
+
+---
+## Contact Support
+If you encounter any issues or need assistance, please reach out to our support team at [dmsql1678@gmail.com](mailto:dmsql1678@gmail.com).
+
+Thank you for choosing "Your Money My Money" to simplify your household finances. We hope this wiki helps you make the most of our expense planner. Happy budgeting!
