@@ -29,9 +29,3 @@ Welcome to the official wiki for "Your Money My Money," the ultimate household e
 * [Privacy Settings](https://chat.openai.com/c/9bf37e16-20d5-45c0-82fe-fbac986c2af1#privacy-settings)
 ### 8. FAQs
 * [Frequently Asked Questions](https://chat.openai.com/c/9bf37e16-20d5-45c0-82fe-fbac986c2af1#frequently-asked-questions)
-
----
-## Contact Support
-If you encounter any issues or need assistance, please reach out to our support team at [dmsql1678@gmail.com](mailto:dmsql1678@gmail.com).
-
-Thank you for choosing "Your Money My Money" to simplify your household finances. We hope this wiki helps you make the most of our expense planner. Happy budgeting!
