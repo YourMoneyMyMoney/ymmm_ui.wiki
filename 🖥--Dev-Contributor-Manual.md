@@ -1,7 +1,7 @@
-## Introduction
+## 1. Introduction
 This wiki page provides a step-by-step guide on how to create a Pull Request, open an Issue, and perform common Git operations.
 
-## Opening an Issue
+## 2. Opening an Issue
 ### Step 1: Navigate to the Repository
 1. Go to the repository where you want to open an Issue on GitHub.
 ### Step 2: Click on "Issues"
@@ -16,7 +16,7 @@ This wiki page provides a step-by-step guide on how to create a Pull Request, op
 4. Optionally, assign the Issue to someone, and label it.
 5. Click "Submit new issue."
 
-## Creating a Pull Request (PR)
+## 3. Creating a Pull Request (PR)
 ### Step 1: Fork the Repository
 1. Navigate to the repository you want to contribute to on GitHub.
 2. Click the "Fork" button in the top right corner to create a copy of the repository under your GitHub account.
@@ -52,7 +52,7 @@ git push origin feature-branch
 ![스크린샷 2023-11-15 오후 10 21 05](https://github.com/YourMoneyMyMoney/ymmm_ui/assets/50673489/093075e0-2ec6-41fc-8d2e-360e6d96ca4e)
 4. Review your changes and click "Create Pull Request."
 
-## Common Git Commands
+## 4. Common Git Commands
 Here are some common Git commands you might find useful:
 
 * git status: Check the status of your working directory.
@@ -64,5 +64,5 @@ Here are some common Git commands you might find useful:
 * git remote: List remote repositories connected to your local repository.
 * git log: View commit history.
 
-## Conclusion
+## 5. Conclusion
 Understanding how to create Pull Requests, open Issues, and use common Git commands is essential for effective collaboration in software development. By following the steps outlined in this wiki page, you can contribute to projects and manage code changes with confidence.
